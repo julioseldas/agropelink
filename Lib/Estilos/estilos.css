@@ -1,0 +1,86 @@
+/* AGROPELINK - ESTILOS 100% LOCALES */
+
+:root {
+    --verde-primario: #53ad57;
+    --verde-secundario: #29b69b;
+    --marron-logo: #894514;
+    --blanco: #ffffff;
+    --gris-fondo: #f4f7f6;
+    --texto-oscuro: #333333;
+    --error: #cc0000;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* Usamos fuentes del sistema para no depender de internet */
+    font-family: 'Segoe UI', Tahoma, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, var(--verde-primario) 0%, var(--verde-secundario) 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    width: 1000px;
+    max-width: 95%;
+    height: 650px;
+    background: var(--blanco);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.login-section {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+}
+
+.btn-primary {
+    background: var(--verde-secundario);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+}
+
+.btn-primary:hover {
+    background: var(--verde-primario);
+}
+
+/* Imagen lateral local */
+.image-section {
+    flex: 1;
+    background-color: var(--marron-logo);
+    /* Si tienes una imagen local, cámbiala aquí */
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding: 40px;
+}
+
+@media (max-width: 768px) {
+    .container { flex-direction: column; height: auto; }
+    .image-section { display: none; }
+}
